@@ -1,0 +1,39 @@
+{
+  "transcript": "Can we do 90 min fielding at Main Ground at 7 AM?",
+  "decision": "MOVE_INDOORS",
+  "best_ground": "indoor_nets",
+  "weighted_aqi": 284,
+  "confidence_tier": "MEDIUM",
+  "confidence_score": 0.58,
+  "reading_time": "2026-12-17T06:45:00+05:30",
+  "is_cached": false,
+  "weather_flags": ["FOG_SAFETY_RISK", "HIGH_STAGNATION"],
+  "weather": {
+    "temp_c": 10.8,
+    "humidity_pct": 84,
+    "wind_speed_kmh": 5.2,
+    "wind_dir_label": "NW",
+    "visibility_km": 0.35
+  },
+  "spoken_summary": "Move fielding indoors today. Dense fog at 0.35 km visibility and calm northwest winds trap PM2.5 near Main Ground.",
+  "explanation": "Dense fog (0.35 km) and calm NW winds trap PM2.5 near the turf. Nearest fresh monitor is 3.2 km away.",
+  "citations": [
+    "CPCB National AQI: Poor (201-300)",
+    "Fog Sports Safety Rule < 0.5 km"
+  ],
+  "notices": [
+    "Nearest station updated 15 minutes ago.",
+    "Valid enums: decision in [PRACTICE, MODIFY, MOVE_INDOORS, CHECK_MANUALLY]; confidence_tier in [HIGH, MEDIUM, LOW]."
+  ],
+  "audio_base64": null,
+  "stations_breakdown": [
+    {
+      "station_id": "delhi_rohini",
+      "raw_aqi": 310,
+      "distance_km": 3.2,
+      "age_minutes": 15,
+      "upwind_aligned": true,
+      "weight_pct": 62
+    }
+  ]
+}

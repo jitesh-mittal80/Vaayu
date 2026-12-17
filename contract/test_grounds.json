@@ -1,0 +1,24 @@
+[
+  {
+    "ground_id": "metro_nsut_delhi",
+    "scenario": "Metro with multiple monitors",
+    "name": "NSUT Main Cricket Ground (Delhi)",
+    "lat": 28.6095,
+    "lon": 77.0378
+  },
+  {
+    "ground_id": "single_monitor_city",
+    "scenario": "City with one nearby monitor",
+    "name": "Pick any Tier-2 city ground with 1 CPCB station",
+    "lat": 26.8467,
+    "lon": 80.9462
+  },
+  {
+    "ground_id": "no_monitor_town",
+    "scenario": "Town with no nearby monitor",
+    "name": "Remote hill/rural ground (triggers LOW confidence)",
+    "lat": 30.1453,
+    "lon": 78.7806
+  }
+]
+
