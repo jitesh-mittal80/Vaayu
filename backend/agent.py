@@ -36,7 +36,17 @@ DEFAULT_GROUNDS: List[Dict[str, Any]] = [
 ]
 
 
-def _select_ground(query: str, grounds: List[Dict[str, Any]]) -> Dict[str, Any]:
+def _select_ground(
+    query: str,
+    grounds: List[Dict[str, Any]],
+    ground_id: Optional[str] = None,
+) -> Dict[str, Any]:
+    if ground_id:
+        for g in grounds:
+            if g.get("ground_id") == ground_id:
+                return g
+        raise ValueError(f"Unknown ground_id: {ground_id!r}")
+
     q = (query or "").lower()
     if "indoor" in q or "net" in q:
         for g in grounds:
@@ -47,6 +57,7 @@ def _select_ground(query: str, grounds: List[Dict[str, Any]]) -> Dict[str, Any]:
             if "turf" in g["ground_id"]:
                 return g
     return grounds[0]
+
 
 
 def _apply_simulation_overrides(
@@ -127,7 +138,10 @@ def advise_from_text(
     simulate: Optional[str] = None,
     transcript_override: Optional[str] = None,
     snapshot_path: Path = DEFAULT_SNAPSHOT_PATH,
+    ground_id: Optional[str] = None,
+    grounds: Optional[List[Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
+
     transcript = (transcript_override or query or "").strip()
     snap = load_snapshot(snapshot_path)
 
@@ -139,7 +153,7 @@ def advise_from_text(
             return fallback
         raise RuntimeError("No snapshot or mock_response.json available")
 
-    ground = _select_ground(transcript, DEFAULT_GROUNDS)
+    ground = _select_ground(transcript, grounds or DEFAULT_GROUNDS, ground_id=ground_id)
     raw_weather = snap.get("weather") or {}
     raw_stations = snap.get("stations") or []
 
@@ -196,6 +210,8 @@ def advise_from_audio(
     simulate: Optional[str] = None,
     fallback_text: Optional[str] = None,
     snapshot_path: Path = DEFAULT_SNAPSHOT_PATH,
+    ground_id: Optional[str] = None,
+    grounds: Optional[List[Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
     transcript = transcribe_audio_bytes(audio_base64, fallback_text=fallback_text)
     return advise_from_text(
@@ -203,6 +219,8 @@ def advise_from_audio(
         simulate=simulate,
         transcript_override=transcript,
         snapshot_path=snapshot_path,
+        ground_id=ground_id,
+        grounds=grounds,
     )
 
 
@@ -217,6 +235,7 @@ def lambda_handler(event: Dict[str, Any], context: Any) -> Dict[str, Any]:
 
     path = (event.get("rawPath") or event.get("path") or "/advise").lower()
     simulate = payload.get("simulate")
+    ground_id=payload.get("ground_id")
 
     if "voice" in path or payload.get("audio_base64"):
         result = advise_from_audio(

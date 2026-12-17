@@ -19,7 +19,7 @@ const DECISION_STYLES = {
 function speakText(text, audioBase64) {
   if (audioBase64) {
     const audio = new Audio(`data:audio/mp3;base64,${audioBase64}`);
-    audio.play().catch(() => {});
+    audio.play().catch(() => { });
     return;
   }
   if (typeof window !== "undefined" && "speechSynthesis" in window && text) {
@@ -70,8 +70,8 @@ export default function App() {
             simulate === "dense_fog"
               ? ["FOG_SAFETY_RISK", "HIGH_STAGNATION"]
               : simulate === "stale_station"
-              ? ["NO_FRESH_STATION_DATA"]
-              : mockContract.weather_flags,
+                ? ["NO_FRESH_STATION_DATA"]
+                : mockContract.weather_flags,
           notices: [
             ...(mockContract.notices || []),
             ...(simulate ? [`Preview simulation mode: ${simulate}`] : []),
@@ -82,8 +82,8 @@ export default function App() {
         return;
       }
 
-       
-      const endpoint = isVoice ? `${base}/voice-advise` : `${base}/advise`; 
+
+      const endpoint = isVoice ? `${base}/voice-advise` : `${base}/advise`;
       const res = await fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -93,7 +93,12 @@ export default function App() {
           simulate: simulate || undefined,
         }),
       });
-      if (!res.ok) throw new Error(`API error (${res.status})`);
+      if (!res.ok) {
+        const errorText = await res.text();
+        console.error("Backend error:", errorText);
+
+        throw new Error(`API error (${res.status}): ${errorText}`);
+      }
       const payload = await res.json();
       setData(payload);
       if (isVoice) speakText(payload.spoken_summary, payload.audio_base64);
