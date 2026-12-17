@@ -1,0 +1,1115 @@
+{
+  "reading_time": "2026-12-17T08:24:29.690596+00:00",
+  "is_cached": false,
+  "weather": {
+    "location_name": "Dindarput",
+    "temp_c": 19.9,
+    "humidity_pct": 34.0,
+    "wind_speed_kmh": 8.3,
+    "wind_dir_deg": 310.0,
+    "wind_dir_label": "NW",
+    "visibility_km": 10.0,
+    "fetched_at": "2026-12-17T08:24:25.057495+00:00"
+  },
+  "stations": [
+    {
+      "station_id": "dwarka-sector_8_delhi_-_dpcc",
+      "station_name": "Dwarka-Sector 8, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.5710274,
+      "lon": 77.0719006,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 361.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "OZONE": 9.0,
+        "PM10": 261.0,
+        "NH3": 12.0,
+        "SO2": 9.0,
+        "PM2.5": 361.0,
+        "NO2": 77.0,
+        "CO": 99.0
+      }
+    },
+    {
+      "station_id": "iit_delhi_delhi_-_iitm",
+      "station_name": "IIT Delhi, Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.54246,
+      "lon": 77.191651,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 304.0,
+      "pollutant_count": 5,
+      "pollutants": {
+        "NO2": 45.0,
+        "PM2.5": 304.0,
+        "PM10": 212.0,
+        "OZONE": 17.0,
+        "CO": 70.0
+      }
+    },
+    {
+      "station_id": "chhawla_delhi-dpcc",
+      "station_name": "Chhawla, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.553573,
+      "lon": 76.993845,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 311.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 311.0,
+        "NO2": 29.0,
+        "NH3": 11.0,
+        "CO": 108.0,
+        "OZONE": 64.0,
+        "SO2": 10.0,
+        "PM10": 285.0
+      }
+    },
+    {
+      "station_id": "crri_mathura_road_delhi_-_iitm",
+      "station_name": "CRRI Mathura Road, Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.5512005,
+      "lon": 77.2735737,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 300.0,
+      "pollutant_count": 5,
+      "pollutants": {
+        "PM10": 211.0,
+        "CO": 74.0,
+        "OZONE": 13.0,
+        "PM2.5": 300.0,
+        "NO2": 13.0
+      }
+    },
+    {
+      "station_id": "punjabi_bagh_delhi_-_dpcc",
+      "station_name": "Punjabi Bagh, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.674045,
+      "lon": 77.131023,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 394.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NO2": 138.0,
+        "CO": 74.0,
+        "PM2.5": 394.0,
+        "NH3": 9.0,
+        "SO2": 37.0,
+        "PM10": 298.0,
+        "OZONE": 9.0
+      }
+    },
+    {
+      "station_id": "shadipur_delhi_-_cpcb",
+      "station_name": "Shadipur, Delhi - CPCB",
+      "city": "Delhi",
+      "lat": 28.6514781,
+      "lon": 77.1473105,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 273.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "SO2": 13.0,
+        "PM10": 216.0,
+        "NO2": 71.0,
+        "CO": 15.0,
+        "OZONE": 45.0,
+        "PM2.5": 273.0,
+        "NH3": 7.0
+      }
+    },
+    {
+      "station_id": "pusa_delhi_-_dpcc",
+      "station_name": "Pusa, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.636818,
+      "lon": 77.173597,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 351.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 351.0,
+        "PM10": 241.0,
+        "NH3": 14.0,
+        "NO2": 11.0,
+        "CO": 94.0,
+        "OZONE": 12.0,
+        "SO2": 11.0
+      }
+    },
+    {
+      "station_id": "ignou_maidan_garhi_delhi_-_dpcc",
+      "station_name": "IGNOU_Maidan Garhi, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.493624,
+      "lon": 77.201159,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 283.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NH3": 6.0,
+        "NO2": 36.0,
+        "SO2": 6.0,
+        "PM10": 223.0,
+        "CO": 80.0,
+        "OZONE": 21.0,
+        "PM2.5": 283.0
+      }
+    },
+    {
+      "station_id": "uttam_nagar_delhi-dpcc",
+      "station_name": "Uttam Nagar, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.6375265,
+      "lon": 77.0571176,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 261.0,
+      "pollutant_count": 6,
+      "pollutants": {
+        "OZONE": 15.0,
+        "NO2": 13.0,
+        "NH3": 2.0,
+        "CO": 91.0,
+        "SO2": 3.0,
+        "PM10": 261.0
+      }
+    },
+    {
+      "station_id": "nsut_jaffarpur_delhi_-_dpcc",
+      "station_name": "NSUT Jaffarpur, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.594004,
+      "lon": 76.909423,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 290.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM10": 187.0,
+        "PM2.5": 290.0,
+        "NH3": 10.0,
+        "CO": 107.0,
+        "OZONE": 20.0,
+        "NO2": 64.0,
+        "SO2": 6.0
+      }
+    },
+    {
+      "station_id": "talkatora_garden_delhi_-_dpcc",
+      "station_name": "Talkatora Garden, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.62181,
+      "lon": 77.1944633,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 294.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NO2": 34.0,
+        "SO2": 3.0,
+        "CO": 64.0,
+        "OZONE": 4.0,
+        "PM2.5": 294.0,
+        "PM10": 170.0,
+        "NH3": 2.0
+      }
+    },
+    {
+      "station_id": "tikri_kalan_delhi-dpcc",
+      "station_name": "Tikri Kalan, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.67518,
+      "lon": 76.980506,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 297.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 297.0,
+        "NO2": 75.0,
+        "SO2": 8.0,
+        "CO": 76.0,
+        "PM10": 195.0,
+        "NH3": 5.0,
+        "OZONE": 20.0
+      }
+    },
+    {
+      "station_id": "ashok_vihar_delhi_-_dpcc",
+      "station_name": "Ashok Vihar, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.695381,
+      "lon": 77.181665,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 383.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 383.0,
+        "PM10": 279.0,
+        "CO": 97.0,
+        "NO2": 52.0,
+        "NH3": 14.0,
+        "SO2": 29.0,
+        "OZONE": 6.0
+      }
+    },
+    {
+      "station_id": "sri_aurobindo_marg_delhi_-_dpcc",
+      "station_name": "Sri Aurobindo Marg, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.531346,
+      "lon": 77.190156,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 348.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "OZONE": 11.0,
+        "NH3": 7.0,
+        "SO2": 22.0,
+        "CO": 85.0,
+        "PM2.5": 348.0,
+        "PM10": 213.0,
+        "NO2": 48.0
+      }
+    },
+    {
+      "station_id": "najafgarh_delhi_-_dpcc",
+      "station_name": "Najafgarh, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.570173,
+      "lon": 76.933762,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 337.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 337.0,
+        "SO2": 23.0,
+        "NH3": 12.0,
+        "PM10": 206.0,
+        "CO": 39.0,
+        "NO2": 82.0,
+        "OZONE": 13.0
+      }
+    },
+    {
+      "station_id": "mandir_marg_delhi_-_dpcc",
+      "station_name": "Mandir Marg, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.636429,
+      "lon": 77.201067,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 351.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM10": 227.0,
+        "NH3": 23.0,
+        "PM2.5": 351.0,
+        "OZONE": 12.0,
+        "SO2": 16.0,
+        "NO2": 152.0,
+        "CO": 129.0
+      }
+    },
+    {
+      "station_id": "wazirpur_delhi_-_dpcc",
+      "station_name": "Wazirpur, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.699793,
+      "lon": 77.165453,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 396.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 396.0,
+        "PM10": 325.0,
+        "SO2": 16.0,
+        "CO": 59.0,
+        "OZONE": 7.0,
+        "NO2": 76.0,
+        "NH3": 14.0
+      }
+    },
+    {
+      "station_id": "mundka_delhi_-_dpcc",
+      "station_name": "Mundka, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.684678,
+      "lon": 77.076574,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 382.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "SO2": 13.0,
+        "NO2": 67.0,
+        "OZONE": 10.0,
+        "PM2.5": 382.0,
+        "PM10": 270.0,
+        "CO": 72.0,
+        "NH3": 6.0
+      }
+    },
+    {
+      "station_id": "dtu_delhi_-_cpcb",
+      "station_name": "DTU, Delhi - CPCB",
+      "city": "Delhi",
+      "lat": 28.7500499,
+      "lon": 77.1112615,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 361.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 361.0,
+        "SO2": 12.0,
+        "CO": 62.0,
+        "OZONE": 10.0,
+        "PM10": 215.0,
+        "NH3": 5.0,
+        "NO2": 35.0
+      }
+    },
+    {
+      "station_id": "nih_narela_delhi_-_dpcc",
+      "station_name": "NIH Narela, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.858447,
+      "lon": 77.095248,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 293.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "SO2": 8.0,
+        "PM2.5": 293.0,
+        "NH3": 14.0,
+        "CO": 80.0,
+        "PM10": 180.0,
+        "NO2": 48.0,
+        "OZONE": 6.0
+      }
+    },
+    {
+      "station_id": "sonia_vihar_delhi_-_dpcc",
+      "station_name": "Sonia Vihar, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.710508,
+      "lon": 77.249485,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 396.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 396.0,
+        "NH3": 11.0,
+        "SO2": 29.0,
+        "OZONE": 8.0,
+        "PM10": 281.0,
+        "NO2": 56.0,
+        "CO": 108.0
+      }
+    },
+    {
+      "station_id": "bawana_delhi_-_dpcc",
+      "station_name": "Bawana, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.7762,
+      "lon": 77.051074,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 342.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 342.0,
+        "CO": 96.0,
+        "NO2": 29.0,
+        "SO2": 13.0,
+        "OZONE": 7.0,
+        "NH3": 6.0,
+        "PM10": 276.0
+      }
+    },
+    {
+      "station_id": "major_dhyan_chand_national_stadium_delhi_-_dpcc",
+      "station_name": "Major Dhyan Chand National Stadium, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.611281,
+      "lon": 77.237738,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 332.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 332.0,
+        "NH3": 8.0,
+        "CO": 73.0,
+        "OZONE": 13.0,
+        "PM10": 215.0,
+        "NO2": 71.0,
+        "SO2": 26.0
+      }
+    },
+    {
+      "station_id": "nehru_nagar_delhi_-_dpcc",
+      "station_name": "Nehru Nagar, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.56789,
+      "lon": 77.250515,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 364.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 364.0,
+        "OZONE": 8.0,
+        "SO2": 15.0,
+        "PM10": 272.0,
+        "NO2": 68.0,
+        "NH3": 10.0,
+        "CO": 84.0
+      }
+    },
+    {
+      "station_id": "jahangirpuri_delhi_-_dpcc",
+      "station_name": "Jahangirpuri, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.73282,
+      "lon": 77.170633,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 383.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 383.0,
+        "NH3": 6.0,
+        "PM10": 291.0,
+        "OZONE": 6.0,
+        "SO2": 16.0,
+        "NO2": 74.0,
+        "CO": 141.0
+      }
+    },
+    {
+      "station_id": "patparganj_delhi_-_dpcc",
+      "station_name": "Patparganj, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.623763,
+      "lon": 77.287209,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 343.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NH3": 12.0,
+        "SO2": 11.0,
+        "CO": 98.0,
+        "PM10": 227.0,
+        "OZONE": 18.0,
+        "PM2.5": 343.0,
+        "NO2": 55.0
+      }
+    },
+    {
+      "station_id": "jawaharlal_nehru_stadium_delhi_-_dpcc",
+      "station_name": "Jawaharlal Nehru Stadium, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.58028,
+      "lon": 77.233829,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 368.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "SO2": 48.0,
+        "CO": 103.0,
+        "PM2.5": 368.0,
+        "NO2": 89.0,
+        "OZONE": 9.0,
+        "NH3": 14.0,
+        "PM10": 223.0
+      }
+    },
+    {
+      "station_id": "badarpur_delhi-dpcc",
+      "station_name": "Badarpur, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.513305,
+      "lon": 77.32634,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 229.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "CO": 54.0,
+        "SO2": 3.0,
+        "NH3": 7.0,
+        "PM10": 137.0,
+        "PM2.5": 229.0,
+        "NO2": 17.0,
+        "OZONE": 5.0
+      }
+    },
+    {
+      "station_id": "okhla_phase-2_delhi_-_dpcc",
+      "station_name": "Okhla Phase-2, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.530785,
+      "lon": 77.271255,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 350.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "CO": 92.0,
+        "PM10": 238.0,
+        "PM2.5": 350.0,
+        "NO2": 45.0,
+        "NH3": 11.0,
+        "SO2": 9.0,
+        "OZONE": 8.0
+      }
+    },
+    {
+      "station_id": "jharoda_kalan_delhi-dpcc",
+      "station_name": "Jharoda Kalan, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.645274,
+      "lon": 76.956375,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 328.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "SO2": 3.0,
+        "OZONE": 34.0,
+        "NO2": 57.0,
+        "NH3": 26.0,
+        "CO": 96.0,
+        "PM2.5": 328.0,
+        "PM10": 242.0
+      }
+    },
+    {
+      "station_id": "sirifort_delhi_-_cpcb",
+      "station_name": "Sirifort, Delhi - CPCB",
+      "city": "Delhi",
+      "lat": 28.5504249,
+      "lon": 77.2159377,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 366.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NO2": 38.0,
+        "NH3": 7.0,
+        "CO": 78.0,
+        "PM10": 253.0,
+        "SO2": 16.0,
+        "OZONE": 7.0,
+        "PM2.5": 366.0
+      }
+    },
+    {
+      "station_id": "ito_delhi_-_cpcb",
+      "station_name": "ITO, Delhi - CPCB",
+      "city": "Delhi",
+      "lat": 28.628624,
+      "lon": 77.24106,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 344.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 344.0,
+        "SO2": 23.0,
+        "OZONE": 16.0,
+        "NH3": 6.0,
+        "CO": 142.0,
+        "PM10": 192.0,
+        "NO2": 44.0
+      }
+    },
+    {
+      "station_id": "karala_delhi-dpcc",
+      "station_name": "Karala, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.7313303,
+      "lon": 77.0402585,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 216.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NO2": 90.0,
+        "NH3": 20.0,
+        "PM2.5": 216.0,
+        "CO": 13.0,
+        "PM10": 154.0,
+        "SO2": 3.0,
+        "OZONE": 5.0
+      }
+    },
+    {
+      "station_id": "narela_delhi_-_dpcc",
+      "station_name": "Narela, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.822836,
+      "lon": 77.101981,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 370.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM10": 296.0,
+        "NO2": 44.0,
+        "SO2": 13.0,
+        "CO": 45.0,
+        "PM2.5": 370.0,
+        "OZONE": 5.0,
+        "NH3": 8.0
+      }
+    },
+    {
+      "station_id": "cantonment_area_delhi_-_dpcc",
+      "station_name": "Cantonment Area, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.594169,
+      "lon": 77.1251,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 329.0,
+      "pollutant_count": 6,
+      "pollutants": {
+        "NO2": 71.0,
+        "NH3": 3.0,
+        "PM2.5": 329.0,
+        "CO": 100.0,
+        "OZONE": 3.0,
+        "SO2": 4.0
+      }
+    },
+    {
+      "station_id": "maidan_garhi_delhi-dpcc",
+      "station_name": "Maidan Garhi, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.475672,
+      "lon": 77.213538,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 232.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "CO": 44.0,
+        "OZONE": 31.0,
+        "NO2": 20.0,
+        "NH3": 1.0,
+        "SO2": 6.0,
+        "PM2.5": 232.0,
+        "PM10": 123.0
+      }
+    },
+    {
+      "station_id": "alipur_delhi_-_dpcc",
+      "station_name": "Alipur, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.815329,
+      "lon": 77.15301,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 324.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM10": 226.0,
+        "CO": 68.0,
+        "NH3": 16.0,
+        "PM2.5": 324.0,
+        "NO2": 40.0,
+        "SO2": 4.0,
+        "OZONE": 5.0
+      }
+    },
+    {
+      "station_id": "igi_airport_(t3)_delhi_-_iitm",
+      "station_name": "IGI Airport (T3), Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.5627763,
+      "lon": 77.1180053,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 290.0,
+      "pollutant_count": 5,
+      "pollutants": {
+        "CO": 94.0,
+        "OZONE": 23.0,
+        "PM10": 193.0,
+        "NO2": 56.0,
+        "PM2.5": 290.0
+      }
+    },
+    {
+      "station_id": "imd_lodhi_road_delhi_-_iitm",
+      "station_name": "IMD Lodhi Road, Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.595528,
+      "lon": 77.225749,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 262.0,
+      "pollutant_count": 5,
+      "pollutants": {
+        "CO": 58.0,
+        "PM2.5": 262.0,
+        "NO2": 39.0,
+        "PM10": 171.0,
+        "OZONE": 30.0
+      }
+    },
+    {
+      "station_id": "jnu_delhi_-_dpcc",
+      "station_name": "JNU, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.540721,
+      "lon": 77.168544,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 283.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NO2": 43.0,
+        "SO2": 2.0,
+        "CO": 48.0,
+        "OZONE": 18.0,
+        "NH3": 3.0,
+        "PM2.5": 283.0,
+        "PM10": 173.0
+      }
+    },
+    {
+      "station_id": "commonwealth_sports_complex_delhi_-_dpcc",
+      "station_name": "Commonwealth Sports Complex, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.615828,
+      "lon": 77.271992,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 262.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM2.5": 262.0,
+        "NO2": 51.0,
+        "CO": 82.0,
+        "OZONE": 19.0,
+        "PM10": 156.0,
+        "NH3": 6.0,
+        "SO2": 6.0
+      }
+    },
+    {
+      "station_id": "chandni_chowk_delhi_-_iitm",
+      "station_name": "Chandni Chowk, Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.656756,
+      "lon": 77.227234,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 316.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "PM10": 234.0,
+        "NO2": 67.0,
+        "PM2.5": 316.0,
+        "NH3": 17.0,
+        "OZONE": 5.0,
+        "SO2": 15.0,
+        "CO": 103.0
+      }
+    },
+    {
+      "station_id": "nsit_dwarka_delhi_-_cpcb",
+      "station_name": "NSIT Dwarka, Delhi - CPCB",
+      "city": "Delhi",
+      "lat": 28.60909,
+      "lon": 77.0325413,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 191.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "OZONE": 13.0,
+        "SO2": 14.0,
+        "CO": 64.0,
+        "PM2.5": 152.0,
+        "NO2": 63.0,
+        "NH3": 30.0,
+        "PM10": 191.0
+      }
+    },
+    {
+      "station_id": "lodhi_road_delhi_-_iitm",
+      "station_name": "Lodhi Road, Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.588333,
+      "lon": 77.221667,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 227.0,
+      "pollutant_count": 4,
+      "pollutants": {
+        "PM2.5": 227.0,
+        "SO2": 17.0,
+        "NO2": 63.0,
+        "PM10": 119.0
+      }
+    },
+    {
+      "station_id": "ghummanhera_delhi-dpcc",
+      "station_name": "Ghummanhera, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.534762,
+      "lon": 76.91609,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 278.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NO2": 63.0,
+        "PM10": 213.0,
+        "SO2": 6.0,
+        "PM2.5": 278.0,
+        "NH3": 20.0,
+        "CO": 131.0,
+        "OZONE": 3.0
+      }
+    },
+    {
+      "station_id": "dr._karni_singh_shooting_range_delhi_-_dpcc",
+      "station_name": "Dr. Karni Singh Shooting Range, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.498571,
+      "lon": 77.26484,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 339.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "CO": 71.0,
+        "PM2.5": 339.0,
+        "NO2": 27.0,
+        "NH3": 9.0,
+        "PM10": 204.0,
+        "SO2": 12.0,
+        "OZONE": 14.0
+      }
+    },
+    {
+      "station_id": "aya_nagar_delhi_-_iitm",
+      "station_name": "Aya Nagar, Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.4706914,
+      "lon": 77.1099364,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 347.0,
+      "pollutant_count": 5,
+      "pollutants": {
+        "OZONE": 27.0,
+        "PM2.5": 347.0,
+        "CO": 51.0,
+        "PM10": 213.0,
+        "NO2": 26.0
+      }
+    },
+    {
+      "station_id": "burari_delhi-dpcc",
+      "station_name": "Burari, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.769667,
+      "lon": 77.206805,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 196.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NO2": 73.0,
+        "NH3": 5.0,
+        "PM2.5": 153.0,
+        "CO": 49.0,
+        "PM10": 196.0,
+        "OZONE": 19.0,
+        "SO2": 15.0
+      }
+    },
+    {
+      "station_id": "anand_vihar_delhi_-_dpcc",
+      "station_name": "Anand Vihar, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.647622,
+      "lon": 77.315809,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 311.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "SO2": 18.0,
+        "OZONE": 12.0,
+        "CO": 103.0,
+        "PM2.5": 311.0,
+        "PM10": 196.0,
+        "NO2": 31.0,
+        "NH3": 4.0
+      }
+    },
+    {
+      "station_id": "vasundhara_enclave_delhi_-_dpcc",
+      "station_name": "Vasundhara Enclave, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.603699,
+      "lon": 77.321644,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 178.0,
+      "pollutant_count": 6,
+      "pollutants": {
+        "NH3": 13.0,
+        "CO": 83.0,
+        "PM10": 178.0,
+        "SO2": 7.0,
+        "OZONE": 8.0,
+        "NO2": 35.0
+      }
+    },
+    {
+      "station_id": "rohini_delhi_-_dpcc",
+      "station_name": "Rohini, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.732528,
+      "lon": 77.11992,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 395.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NH3": 12.0,
+        "CO": 97.0,
+        "OZONE": 11.0,
+        "PM10": 296.0,
+        "SO2": 9.0,
+        "PM2.5": 395.0,
+        "NO2": 63.0
+      }
+    },
+    {
+      "station_id": "ihbas_dilshad_garden_delhi_-_cpcb",
+      "station_name": "IHBAS, Dilshad Garden, Delhi - CPCB",
+      "city": "Delhi",
+      "lat": 28.6811736,
+      "lon": 77.3025234,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 238.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NH3": 4.0,
+        "PM10": 169.0,
+        "NO2": 27.0,
+        "PM2.5": 238.0,
+        "SO2": 7.0,
+        "CO": 36.0,
+        "OZONE": 13.0
+      }
+    },
+    {
+      "station_id": "r_k_puram_delhi_-_dpcc",
+      "station_name": "R K Puram, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.563262,
+      "lon": 77.186937,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 355.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "NH3": 8.0,
+        "PM2.5": 355.0,
+        "NO2": 73.0,
+        "SO2": 7.0,
+        "CO": 69.0,
+        "PM10": 238.0,
+        "OZONE": 13.0
+      }
+    },
+    {
+      "station_id": "ghoga_delhi-dpcc",
+      "station_name": "Ghoga, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.818435,
+      "lon": 77.057932,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 281.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "OZONE": 4.0,
+        "PM10": 281.0,
+        "NH3": 15.0,
+        "SO2": 11.0,
+        "CO": 83.0,
+        "PM2.5": 248.0,
+        "NO2": 44.0
+      }
+    },
+    {
+      "station_id": "burari_crossing_delhi_-_iitm",
+      "station_name": "Burari Crossing, Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.7256504,
+      "lon": 77.2011573,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 324.0,
+      "pollutant_count": 5,
+      "pollutants": {
+        "PM2.5": 324.0,
+        "PM10": 214.0,
+        "NO2": 27.0,
+        "OZONE": 7.0,
+        "CO": 96.0
+      }
+    },
+    {
+      "station_id": "nangloi_delhi-dpcc",
+      "station_name": "Nangloi, Delhi-DPCC",
+      "city": "Delhi",
+      "lat": 28.6835525,
+      "lon": 77.0742812,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 255.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "SO2": 8.0,
+        "NH3": 7.0,
+        "OZONE": 20.0,
+        "PM2.5": 255.0,
+        "NO2": 104.0,
+        "CO": 101.0,
+        "PM10": 190.0
+      }
+    },
+    {
+      "station_id": "vivek_vihar_delhi_-_dpcc",
+      "station_name": "Vivek Vihar, Delhi - DPCC",
+      "city": "Delhi",
+      "lat": 28.672342,
+      "lon": 77.31526,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 385.0,
+      "pollutant_count": 7,
+      "pollutants": {
+        "SO2": 7.0,
+        "PM10": 281.0,
+        "NO2": 77.0,
+        "CO": 109.0,
+        "PM2.5": 385.0,
+        "NH3": 21.0,
+        "OZONE": 5.0
+      }
+    },
+    {
+      "station_id": "pusa_delhi_-_iitm",
+      "station_name": "Pusa, Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.63611,
+      "lon": 77.173332,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 311.0,
+      "pollutant_count": 5,
+      "pollutants": {
+        "PM2.5": 311.0,
+        "PM10": 190.0,
+        "NO2": 61.0,
+        "OZONE": 24.0,
+        "CO": 75.0
+      }
+    },
+    {
+      "station_id": "north_campus_du_delhi_-_iitm",
+      "station_name": "North Campus, DU, Delhi - IITM",
+      "city": "Delhi",
+      "lat": 28.689924,
+      "lon": 77.214261,
+      "last_update": "17-12-2026 13:00:00",
+      "aqi": 341.0,
+      "pollutant_count": 5,
+      "pollutants": {
+        "OZONE": 50.0,
+        "PM2.5": 341.0,
+        "CO": 110.0,
+        "PM10": 213.0,
+        "NO2": 66.0
+      }
+    }
+  ]
+}
