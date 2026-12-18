@@ -63,6 +63,9 @@ def fetch_cpcb_records(api_key: str, city: Optional[str] = None, limit: int = 10
 def aggregate_station_aqi(records: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     grouped: Dict[str, Dict[str, Any]] = {}
     pollutants_by_station: Dict[str, Dict[str, float]] = defaultdict(dict)
+    # A station has multiple pollutant rows. Keep each row's timestamp so
+    # that the age belongs to the pollutant that actually sets its AQI.
+    pollutant_updates: Dict[str, Dict[str, str]] = defaultdict(dict)
 
     for row in records:
         station_name = (row.get("station") or "").strip()
@@ -97,15 +100,23 @@ def aggregate_station_aqi(records: List[Dict[str, Any]]) -> List[Dict[str, Any]]
 
         if pollutant:
             pollutants_by_station[station_id][pollutant] = sub_idx
+            if row.get("last_update"):
+                pollutant_updates[station_id][pollutant] = str(row["last_update"])
 
     stations: List[Dict[str, Any]] = []
     for st_id, meta in grouped.items():
         p_map = pollutants_by_station[st_id]
         has_pm = ("PM2.5" in p_map) or ("PM10" in p_map)
         if len(p_map) >= 3 and has_pm:
+            dominant_pollutant = max(p_map, key=p_map.get)
             stations.append({
                 **meta,
+                "last_update": (
+                    pollutant_updates[st_id].get(dominant_pollutant)
+                    or meta.get("last_update")
+                ),
                 "aqi": round(max(p_map.values()), 1),
+                "dominant_pollutant": dominant_pollutant,
                 "pollutant_count": len(p_map),
                 "pollutants": p_map,
             })
@@ -120,7 +131,8 @@ def load_snapshot(path: Path = DEFAULT_SNAPSHOT_PATH) -> Optional[Dict[str, Any]
     if not path.exists():
         return None
     data = json.loads(path.read_text(encoding="utf-8"))
-    data["is_cached"] = True
+    # Preserve is_cached from file; it's set to False on fresh writes
+    # but callers may set it True when serving stale data
     return data
 
 
